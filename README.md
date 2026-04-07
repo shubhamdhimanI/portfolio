@@ -51,31 +51,8 @@ src/
 
 ---
 
-## Getting started
-
-```bash
-npm install
-npm run dev
-```
-
 Open [http://localhost:3000](http://localhost:3000).
 
-### Scripts
-
-| Command | Purpose |
-|---------|---------|
-| `npm run dev` | Development server (Turbopack) |
-| `npm run build` | Production build |
-| `npm run start` | Serve production output |
-| `npm run lint` | ESLint |
-
----
-
-## Deployment
-
-Deploy anywhere that supports Next.js (e.g. [Vercel](https://vercel.com)): connect the repo, set the framework to **Next.js**, and use the default build command `next build`.
-
----
 
 ## License
 
